@@ -17,7 +17,7 @@ Beyond development, I have a strong interest in **cybersecurity and AI-driven so
 
 ## 🧠 Research & Publications
 
-📄 **Cybersecurity Challenges in South African SMEs: A Systematic Literature Review**  
+📄 **Cybersecurity Issues and Solutions within South African SMEs: A Systematic Literature Review**  
 **Authors:** Benediction Kitwa Kalombola, Tabisa Ncubukezi  
 **Institution:** Cape Peninsula University of Technology  
 
